@@ -7,9 +7,20 @@ Resource: Titan
 * Login node: userid@titan.ccs.ornl.gov
 * DTN node: userid@dtn.ccs.ornl.gov
 
+Queue policies in \#cores instead of \#nodes:
+
+| Bin | Min Cores | Max Cores | Max Walltime (Hours) | Aging Boost (Days) |
+|-----|-----------|-----------|----------------------|--------------------|
+| 1   | 180000    | —         | 24                   | 15                 |
+| 2   | 60000     | 179984    | 24                   | 5                  |
+| 3   | 5008      | 59984     | 12                   | 0                  |
+| 4   | 1016      | 4992      | 6                    | 0                  |
+| 5   | 16        | 1000      | 2                    | 0                  |
+
 Workload:
 * Executable: Gromacs compiled against OpenMPI v??
-* System: ??
+* Executable runtime: ~15 minutes
+* Physical system: ??
 * Input files: ??
 
 Runs:
