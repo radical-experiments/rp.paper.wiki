@@ -30,31 +30,37 @@ Runs:
 
 
 ## Weak Scalability
-Definition: how the solution time varies with the number of processors for a fixed problem size per processor
 
-|N runs| N tasks | N core/task | N generations | N pilot | N core/pilot | Resource |
-|------|---------|-------------|---------------|---------|--------------|----------|
-| 2    | 128     | 8           | 1             | 1       | 1024         | Titan    |
-| 2    | 256     | 8           | 1             | 1       | 2048         | Titan    |
-| 2    | 512     | 8           | 1             | 1       | 4096         | Titan    |
-| 2    | 1024    | 8           | 1             | 1       | 8192         | Titan    |
-| 2    | 2048    | 8           | 1             | 1       | 16384        | Titan    |
-| 2    | 4096    | 8           | 1             | 1       | 32768        | Titan    |
-| 2    | 8192    | 8           | 1             | 1       | 65536        | Titan    |
-| 2    | 16384   | 8           | 1             | 1       | 131072       | Titan    |
-| 2    | 32768   | 8           | 1             | 1       | 262144       | Titan    |
+Definitions: 
+* Weak scalability: how the solution time varies with the number of processors for a fixed problem size per processor
+* Ideal Runtime: the time taken by the workload to run on the given resources without any overhead
+* Walltime: the walltime asked for the pilot
+* Max Walltime: the maximum walltime that can be asked for the given size of the pilot
+
+|N runs| N tasks | N core/task | N generations | N pilot | N core/pilot | Ideal Runtime  | Walltime | Max Walltime | Resource |
+|------|---------|-------------|---------------|---------|--------------|----------------|----------|--------------|----------|
+| 2    | 32      | 32          | 1             | 1       | 1024         | 15m            | 1h       | 1h           | Titan    |
+| 2    | 64      | 32          | 1             | 1       | 2048         | 15m            | 1h       | 6h           | Titan    |
+| 2    | 128     | 32          | 1             | 1       | 4096         | 15m            | 1h       | 6h           | Titan    |
+| 2    | 256     | 32          | 1             | 1       | 8192         | 15m            | 1h       | 12h          | Titan    |
+| 2    | 512     | 32          | 1             | 1       | 16384        | 15m            | 1h       | 12h          | Titan    |
+| 2    | 1024    | 32          | 1             | 1       | 32768        | 15m            | 1h       | 12h          | Titan    |
+| 2    | 2048    | 32          | 1             | 1       | 65536        | 15m            | 1h       | 24h          | Titan    |
+| 2    | 4096    | 32          | 1             | 1       | 131072       | 15m            | 1h       | 24h          | Titan    |
+| 2    | 8192    | 32          | 1             | 1       | 262144       | 15m            | 1h       | 24h          | Titan    |
 
 ## Strong Scalability
-Definition: how the solution time varies with the number of processors for a fixed total problem size
 
-|N runs| N tasks | N core/task | N generations | N pilot | N core/pilot | Resource |
-|------|---------|-------------|---------------|---------|--------------|----------|
-| 2    | 65536   | 8           | 512           | 1       | 1024         | Titan    |
-| 2    | 65536   | 8           | 256           | 1       | 2048         | Titan    |
-| 2    | 65536   | 8           | 128           | 1       | 4096         | Titan    |
-| 2    | 65536   | 8           | 64            | 1       | 8192         | Titan    |
-| 2    | 65536   | 8           | 32            | 1       | 16384        | Titan    |
-| 2    | 65536   | 8           | 16            | 1       | 32768        | Titan    |
-| 2    | 65536   | 8           | 8             | 1       | 65536        | Titan    |
-| 2    | 65536   | 8           | 4             | 1       | 131072       | Titan    |
-| 2    | 65536   | 8           | 2             | 1       | 262144       | Titan    |
+Definitions: 
+* Strong scalability: how the solution time varies with the number of processors for a fixed total problem size
+* Ideal Runtime: the time taken by the workload to run on the given resources without any overhead
+* Walltime: the walltime asked for the pilot
+* Max Walltime: the maximum walltime that can be asked for the given size of the pilot
+
+|N runs| N tasks | N core/task | N generations | N pilot | N core/pilot | Ideal Runtime  | Walltime | Max Walltime | Resource |
+|------|---------|-------------|---------------|---------|--------------|----------------|----------|--------------|----------|
+| 2    | 16384   | 32          | 32            | 1       | 16384        | 480m (8h)      | 12h      | 12h          | Titan    |
+| 2    | 16384   | 32          | 16            | 1       | 32768        | 240m (4h)      | 12h      | 12h          | Titan    |
+| 2    | 16384   | 32          | 8             | 1       | 65536        | 120m (2h)      | 12h      | 24h          | Titan    |
+| 2    | 16384   | 32          | 4             | 1       | 131072       | 60m  (1h)      | 12h      | 24h          | Titan    |
+| 2    | 16384   | 32          | 2             | 1       | 262144       | 30m  (0.5h)    | 12h      | 24h          | Titan    |
