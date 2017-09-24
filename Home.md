@@ -23,6 +23,10 @@ Workload:
 * Physical system: ??
 * Input files: ??
 
+Software: 
+* [RADICAL-Pilot](https://github.com/radical-cybertools/radical.pilot/wiki) 
+* [RADICAL-Analytics](https://github.com/radical-cybertools/radical.analytics/wiki)
+
 Runs:
 * \#units: >= 65,536
 * \#cores: <= 299,008
