@@ -68,3 +68,14 @@ Definitions:
 | 2    | 16384   | 32          | 8             | 1       | 65536        | 120m (2h)      | 3h      | 24h          | Titan    |
 | 2    | 16384   | 32          | 4             | 1       | 131072       | 60m  (1h)      | 2h      | 24h          | Titan    |
 | 2    | 16384   | 32          | 2             | 1       | 262144       | 30m  (0.5h)    | 2h      | 24h          | Titan    |
+
+
+## Actual Wworkload
+
+The above runs have been performed with a Synapse drop-in replacement.  To close out, the largest runs from weak and strong scaling are now verified with an actual GROMACS workload:
+
+|N runs| N tasks | N core/task | N generations | N pilot | N core/pilot | Ideal Runtime  | Walltime | Max Walltime | Resource |
+|------|---------|-------------|---------------|---------|--------------|----------------|----------|--------------|----------|
+| 2    | 16384   | 32          | 2             | 1       | 262144       | 30m  (0.5h)    | 2h      | 24h          | Titan    |
+| 2    | 8192    | 32          | 1             | 1       | 262144       | 15m            | 1h       | 24h          | Titan    |
+
