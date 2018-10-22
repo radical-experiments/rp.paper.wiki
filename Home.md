@@ -53,6 +53,16 @@ Definitions:
 | 2    | 4096    | 32          | 1             | 1       | 131072       | 15m            | 1h       | 24h          | Titan    |
 | 2    | 8192    | 32          | 1             | 1       | 262144       | 15m            | 1h       | 24h          | Titan    |
 
+## Weak Scalability with BoT Scheduler (Sep 2018)
+
+* Workload: See Figure 4 of https://arxiv.org/pdf/1801.01843.pdf
+* Plotting: See Figure 5 of https://arxiv.org/pdf/1801.01843.pdf
+
+|N runs| N tasks | N core/task | N generations | N pilot | N core/pilot | Ideal Runtime  | Walltime | Max Walltime | Resource |
+|------|---------|-------------|---------------|---------|--------------|----------------|----------|--------------|----------|
+| 2    | 256     | 32          | 1             | 1       | 8192         | 15m            | 1h       | 12h          | Titan    |
+| 2    | 2048    | 32          | 1             | 1       | 65536        | 15m            | 1h       | 24h          | Titan    |
+
 ## Strong Scalability
 
 Definitions: 
